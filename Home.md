@@ -23,3 +23,6 @@
 
 * Accurate proton affinity and gas-phase basicity values for molecules important in biocatalysis; Moser, Range, York;  J Phys Chem B. 2010 Nov 4; 114(43): 13911–13921. [[LINK]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2970571/)  
 `The large variation in experimentally determined PA and GPB values underscore the need for a systematic high-level quantum chemical characterization.`
+
+* Gas-Phase Thermochemical Properties of the Damaged Base O6-Methylguanine versus Adenine and Guanine; Zhachkina et al; J. Org. Chem., 2009, 74 (19), pp 7429–7440 [[LINK]](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Gas-Phase+Thermochemical+Properties+of+the+Damaged+Base+O6-Methylguanine+versus+Adenine+and+Guanine&btnG=)  
+`Comparison of these values to calculations indicates that we may have a mixture of the keto and enol tautomers under our conditions in the gas phase, although it is also possible that we only have the canonical form since in the Cooks method, we form the proton-bound dimers via electrospray of an aqueous solution, which should favor guanine in the canonical form.`
