@@ -20,3 +20,6 @@
 
 * Proton Affinity of Uracil. A Computational Study of Protonation Sites; Wolken and Turecek; J Am Soc Mass Spectrom 2000, 11, 1065–1071; [[PDF]](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.728.3634&rep=rep1&type=pdf)  
 `"Uracil is an interesting model in that it can exist in several tautomers each providing several potential protonation sites leading to a multitude of ion isomers" `
+
+* Accurate proton affinity and gas-phase basicity values for molecules important in biocatalysis; Moser, Range, York;  J Phys Chem B. 2010 Nov 4; 114(43): 13911–13921. [[LINK]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2970571/)  
+`The large variation in experimentally determined PA and GPB values underscore the need for a systematic high-level quantum chemical characterization.`
