@@ -16,6 +16,11 @@
 * Ion activation methods for tandem MS; Sleno and Volmer; J. Mass Spectrom. 2004; 39: 1091–1112 [[LINK]](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%22When+an+ion+with+a+high+translational+energy+undergoes+an+inelastic+collision+with+a+neutral%22&btnG=)  
 `"When an ion with a high translational energy undergoes an inelastic collision with a neutral, part of the translational energy is converted into internal energy of the ion, leading to subsequent decomposition"`
 
+* Ion Energy versus Ion Velocity versus Center-of-Mass Collision Energy in Collision-Induced Dissociation of Ions; ; A. K. Shukla R. K. Boyd; Rapid Commun Mass Spectrom 1990, Volume 4, Issue 4, 137; [[PDF]](https://onlinelibrary.wiley.com/doi/pdf/10.1002/rcm.1290040412)  
+`"...its velocity is in the regime of that of low energy ions as normally used in triple quadrupole experiments (e.g., an ion of mass 100 travels at 1.4 x l0^4 m/s (14 kms) at 100 eV)."   
+"...is the velocity of the ion, and not its laboratory-frame translational energy, that is important in determining
+the mechanism of collisional activation."`
+
 **Reading list (protonation)**
 
 * Proton Affinity of Uracil. A Computational Study of Protonation Sites; Wolken and Turecek; J Am Soc Mass Spectrom 2000, 11, 1065–1071; [[PDF]](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.728.3634&rep=rep1&type=pdf)  
@@ -26,3 +31,13 @@
 
 * Gas-Phase Thermochemical Properties of the Damaged Base O6-Methylguanine versus Adenine and Guanine; Zhachkina et al; J. Org. Chem., 2009, 74 (19), pp 7429–7440 [[LINK]](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Gas-Phase+Thermochemical+Properties+of+the+Damaged+Base+O6-Methylguanine+versus+Adenine+and+Guanine&btnG=)  
 `Comparison of these values to calculations indicates that we may have a mixture of the keto and enol tautomers under our conditions in the gas phase, although it is also possible that we only have the canonical form since in the Cooks method, we form the proton-bound dimers via electrospray of an aqueous solution, which should favor guanine in the canonical form.`
+
+
+**Reading list (scattering contour diagrams)**
+
+
+* Collision‐induced intramolecular energy transfer and dissociation of acetone molecular ion; Qian, Shukla, and Futrell;  [[PDF]](https://aip.scitation.org/doi/pdf/10.1063/1.458369?class=pdf)  
+`The fact that we do observe CID and that the peak maximum corresponds to a kinetic energy gain by the system of 2.2 eV demonstrates that a large excess of internal energy is converted into translation of the recoiling acetone ion and helium atom before the dissociation occurs. The acetone ion then dissociates to generate acetyl ions with a centroid located on this circle...`
+
+* A hybrid tandem supersonic beam mass spectrometer for the study of collision-induced dissociation of ions in the energy range <1 to 3000 eV; Shukla et al; International Journal of Mass Spectrometry and Zon Processes, 86 (1988) 61-82; [[LINK]](https://www.sciencedirect.com/science/article/pii/0168117688800557)  
+`"A fundamental distinguishing characteristic of the present tandem instrument is the use of a supersonic neutral beam instead of a gas cell to define the collision region."  "Moreover, acetone ion CID at high energy has been carefully studied [58] and the energetics of the process are known. For the present experiment, 3000 eV acetone ions from the first-stage mass spectrometer were decelerated to 25 eV laboratory energy. A supersonic beam of neat argon was used to activate the dissociation process. Energy, intensity, and angular analysis were done for acetyl product ions with the detector quadrupole set to transmit m/z 43 ions."`
