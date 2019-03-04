@@ -6,6 +6,10 @@
 
 **Reading list (general)**
 
+* Theoretical Mass Spectrometry - Tracing Ions with Classical Trajectories; Kihyung Song and Riccardo Spezia; [[LINK]](https://www.degruyter.com/view/product/460860)  
+`This book covers reaction dynamics of unimolecular dissociation and bimolecular ionization. It discusses fragmentation mechanisms of molecules under mass spectrometry conditions and the resulting peaks observed in ESI-MS/MS experiments. The underlying principles are used to understand everything from small molecules to biological poly-peptides collision induced dissociation. In a theoretical approach, gas phase reactivity of molecular ions is coupled with chemical dynamics simulations. (Comment: excellent book and required reading material for beginners and experts alike.)` 
+
+
 * Principles of Collisional Activation in Analytical Mass Spectrometry; McLuckey; (JASMS 1992, 3, 599-614 [[PDF]](https://link.springer.com/content/pdf/10.1016/1044-0305%2892%2985001-Z.pdf)   
 `General description of CID and processes, simply a reference work`
 
