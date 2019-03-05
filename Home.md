@@ -36,7 +36,7 @@ the mechanism of collisional activation."`
 **Reading list (scattering contour diagrams)**
 
 
-* Collision‐induced intramolecular energy transfer and dissociation of acetone molecular ion; Qian, Shukla, and Futrell;  [[PDF]](https://aip.scitation.org/doi/pdf/10.1063/1.458369?class=pdf)  
+* Collision‐induced intramolecular energy transfer and dissociation of acetone molecular ion; Qian, Shukla, and Futrell; J. Chem. Phys. 92, 5988 (1990);   [[PDF]](https://aip.scitation.org/doi/pdf/10.1063/1.458369?class=pdf)  
 `The fact that we do observe CID and that the peak maximum corresponds to a kinetic energy gain by the system of 2.2 eV demonstrates that a large excess of internal energy is converted into translation of the recoiling acetone ion and helium atom before the dissociation occurs. The acetone ion then dissociates to generate acetyl ions with a centroid located on this circle...`
 
 * A hybrid tandem supersonic beam mass spectrometer for the study of collision-induced dissociation of ions in the energy range <1 to 3000 eV; Shukla et al; International Journal of Mass Spectrometry and Zon Processes, 86 (1988) 61-82; [[LINK]](https://www.sciencedirect.com/science/article/pii/0168117688800557)  
