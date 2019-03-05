@@ -42,6 +42,9 @@ the mechanism of collisional activation."`
 * A hybrid tandem supersonic beam mass spectrometer for the study of collision-induced dissociation of ions in the energy range <1 to 3000 eV; Shukla et al; International Journal of Mass Spectrometry and Zon Processes, 86 (1988) 61-82; [[LINK]](https://www.sciencedirect.com/science/article/pii/0168117688800557)  
 `"A fundamental distinguishing characteristic of the present tandem instrument is the use of a supersonic neutral beam instead of a gas cell to define the collision region."  "Moreover, acetone ion CID at high energy has been carefully studied [58] and the energetics of the process are known. For the present experiment, 3000 eV acetone ions from the first-stage mass spectrometer were decelerated to 25 eV laboratory energy. A supersonic beam of neat argon was used to activate the dissociation process. Energy, intensity, and angular analysis were done for acetyl product ions with the detector quadrupole set to transmit m/z 43 ions."`
 
+* Fundamentals of Tandem Mass Spectrometry: A Dynamics Study of Simple C-C Bond Cleavage in Collision-Activated Dissociation of Polyatomic Ions at Low Energy; Anil K. Shukla, Kuangnan Qian, Stephen Anderson}
+and Jean H. Futrell; JAm Soc Mass Spectrom 1990, 1, 6-15; [[PDF]](https://link.springer.com/content/pdf/10.1016/1044-0305%2890%2980002-5.pdf)  
+`Acetyl ions from acetone ion are predominantly backwardscattered, with intensity maxima lying inside and outside the elastic scattering circle, confirming our previous observation that electronically excited states are important in low-energy acetone CAD. E//Electron ionization 70 eV// `
 
 **Reading list (physical processes)**
 
@@ -52,3 +55,5 @@ in energy) with a neutral target gas can reveal spectroscopic information on the
 Information on the dynamics of the collision, lifetimes of species, collision cross-sections and populations of states
 can be revealed.`
 
+* Characterization of a High-Pressure Quadrupole Collision Cell for Low-Energy Collision-Induced Dissociation; Michael Morris, Pierre Thibault, and Robert K. Boyd; J Am Soc Mass Spedrom 1994,5,1042-1063 [[PDF]](https://link.springer.com/content/pdf/10.1016/1044-0305(94)85066-6.pdf)  
+`The transmission efficiency of the high-pressure collision cell was investigated for multiply protonated protein species as a function of collision energy, collision gas thickness, and collision gas type.`
