@@ -32,6 +32,9 @@ the mechanism of collisional activation."`
 * Gas-Phase Thermochemical Properties of the Damaged Base O6-Methylguanine versus Adenine and Guanine; Zhachkina et al; J. Org. Chem., 2009, 74 (19), pp 7429–7440 [[LINK]](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Gas-Phase+Thermochemical+Properties+of+the+Damaged+Base+O6-Methylguanine+versus+Adenine+and+Guanine&btnG=)  
 `Comparison of these values to calculations indicates that we may have a mixture of the keto and enol tautomers under our conditions in the gas phase, although it is also possible that we only have the canonical form since in the Cooks method, we form the proton-bound dimers via electrospray of an aqueous solution, which should favor guanine in the canonical form.`
 
+* Influence of Ionization Source Conditions on the Gas-Phase Protomer Distribution of Anilinium and Related Cations; Athula  Attygalle,Hanxue Xia and Julius Pavlov; JASMS August 2017, Volume 28, Issue 8, pp 1575–1586; [[LINK]](https://link.springer.com/article/10.1007/s13361-017-1640-0)  
+`Despite the apparent simplicity of the problem, the preferred protonation site of aniline in the gas phase—the amino group or the aromatic ring—has been a topic of controversy. Our results not only provide unambiguous evidence that ring- and nitrogen-protonated aniline can coexist and be interconverted in the gas phase, but also that the ratio of the protomers depends on the internal energy of the original ion. ... It has been noted that some protonated species formed under certain MS ionization conditions are not always the thermodynamically most favored species`
+
 
 **Reading list (scattering contour diagrams)**
 
