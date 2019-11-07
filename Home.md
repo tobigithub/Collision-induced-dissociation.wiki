@@ -70,3 +70,8 @@ can be revealed.`
 
 * Characterization of a High-Pressure Quadrupole Collision Cell for Low-Energy Collision-Induced Dissociation; Michael Morris, Pierre Thibault, and Robert K. Boyd; J Am Soc Mass Spedrom 1994,5,1042-1063 [[PDF]](https://link.springer.com/content/pdf/10.1016/1044-0305(94)85066-6.pdf)  
 `The transmission efficiency of the high-pressure collision cell was investigated for multiply protonated protein species as a function of collision energy, collision gas thickness, and collision gas type.`
+
+
+**Reading list (interesting processes)**
+Reaction of arylium ions with the collision gas N2 in electrospray ionization mass spectrometry
+[[PDF]](https://onlinelibrary.wiley.com/doi/full/10.1002/rcm.7147)
