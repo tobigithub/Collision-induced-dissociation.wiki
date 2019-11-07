@@ -73,5 +73,7 @@ can be revealed.`
 
 
 **Reading list (interesting processes)**
-Reaction of arylium ions with the collision gas N2 in electrospray ionization mass spectrometry
+
+
+* Reaction of arylium ions with the collision gas N2 in electrospray ionization mass spectrometry
 [[PDF]](https://onlinelibrary.wiley.com/doi/full/10.1002/rcm.7147)
