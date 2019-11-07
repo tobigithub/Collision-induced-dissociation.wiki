@@ -76,4 +76,5 @@ can be revealed.`
 
 
 * Reaction of arylium ions with the collision gas N2 in electrospray ionization mass spectrometry
-[[PDF]](https://onlinelibrary.wiley.com/doi/full/10.1002/rcm.7147)
+[[PDF]](https://onlinelibrary.wiley.com/doi/full/10.1002/rcm.7147)  
+`Electrospray ionization tandem mass spectra show that the arylium ions can react with 'inert' N2 in the collision cell to yield diazonium ions. High accuracy HCD spectra in the ppm range confirm that N2 (exact mass 28.0061) is added to the arylium ions. Replacing N2 with Ar in the collision cell eliminates formation of the diazonium ions. `
